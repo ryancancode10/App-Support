@@ -30,11 +30,11 @@ html[lang="ko"] body { word-break: keep-all; overflow-wrap: anywhere; }
 /* 영상이 뜨기 전, 또는 못 뜰 때 보이는 첫 장면. */
 .hero { background-size: cover; background-position: center; }
 .codepad .hero { background-image: url(codepad/header.jpg); }
-.solum .hero { background-image: url(solum/header.jpg); }
+.solum .hero { background-image: url(solum/header.jpg?v=6); }
 .solcal .hero { background-image: url(solcal/header.jpg); }
 @media (prefers-color-scheme: dark) {
   .codepad .hero { background-image: url(codepad/header-dark.jpg?v=5); }
-  .solum .hero { background-image: url(solum/header-dark.jpg); }
+  .solum .hero { background-image: url(solum/header-dark.jpg?v=6); }
   .solcal .hero { background-image: url(solcal/header-dark.jpg); }
 }
 
