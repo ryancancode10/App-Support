@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Solum — AI chat that runs on your device</title>
 <meta name="description" content="AI chat for iPhone and iPad that runs open models on your device.">
-<link rel="stylesheet" href="../app.css">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../app.css?v=2">
 </head>
 <body class="solum">
 <!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
 <div class="hero" aria-hidden="true">
   <video muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback
-         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1" poster="header.jpg">
+         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1">
+    <source src="header-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
     <source src="header.mp4" type="video/mp4">
   </video>
   <div class="shield"></div>
@@ -21,7 +23,7 @@
 <h1>Solum</h1>
 <p class="tag">AI chat for iPhone and iPad that can run on your device.</p>
 <div class="lede"><p>Download an open model once and chat with it offline, with no account. If you want a bigger model, add your own API key and Solum connects to that provider. <strong>The app always shows which one you're using.</strong></p></div>
-<p class="btns"><a class="btn" href="https://apps.apple.com/app/id6794373197">View on the App Store</a><a class="btn ghost" href="support.html">Support</a><a class="btn ghost" href="privacy.html">Privacy</a></p>
+<p class="btns"><a class="btn" href="https://apps.apple.com/app/id6794373197">App Store</a><a class="btn ghost" href="support.html">Support</a><a class="btn ghost" href="privacy.html">Privacy</a></p>
 
 <h2>On your device</h2>
 <ul class="plain">
@@ -51,6 +53,6 @@
 <p>Solum is free, with no subscription and no in-app purchases. If you connect a cloud provider, that provider bills you directly at its own prices.</p>
 <p class="foot">Questions or bugs? The <a href="support.html">support page</a> has answers and a feedback form. The <a href="privacy.html">privacy policy</a> lists everything that can leave your device.</p>
 </div>
-<script src="../hero.js"></script>
+<script src="../hero.js?v=2"></script>
 </body>
 </html>

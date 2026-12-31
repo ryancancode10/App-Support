@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CodePad — Support</title>
 <meta name="description" content="Help and feedback for CodePad.">
-<link rel="stylesheet" href="../app.css">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../app.css?v=2">
 </head>
 <body class="codepad">
 <!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
 <div class="hero" aria-hidden="true">
   <video muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback
-         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1" poster="header.jpg">
+         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1">
+    <source src="header-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
     <source src="header.mp4" type="video/mp4">
   </video>
   <div class="shield"></div>
@@ -67,6 +69,6 @@
   <p>Not by CodePad. If the file lives in a service such as iCloud Drive, that service may sync it. The <a href="privacy.html">privacy policy</a> has the details.</p>
 </details>
 </div>
-<script src="../hero.js"></script>
+<script src="../hero.js?v=2"></script>
 </body>
 </html>

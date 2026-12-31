@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Solcal 개인정보 처리방침</title>
 <meta name="description" content="Solcal이 일정과 할 일, 목소리를 어떻게 다루는지 알려 드려요.">
-<link rel="stylesheet" href="../app.css">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../app.css?v=2">
 </head>
 <body class="solcal">
 <!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
 <div class="hero" aria-hidden="true">
   <video muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback
-         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1" poster="header.jpg">
+         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1">
+    <source src="header-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
     <source src="header.mp4" type="video/mp4">
   </video>
   <div class="shield"></div>
@@ -63,6 +65,6 @@
 <h2>문의</h2>
 <p>개인정보에 관한 질문과 요청은 <a href="https://forms.gle/Jm3jDNEy9FcMm2is7">의견 양식</a>으로 보내 주세요.</p>
 </div>
-<script src="../hero.js"></script>
+<script src="../hero.js?v=2"></script>
 </body>
 </html>

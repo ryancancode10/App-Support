@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Solcal — 말로 쓰는 캘린더</title>
 <meta name="description" content="말하거나 적으면 일정이 되는 아이폰 캘린더.">
-<link rel="stylesheet" href="../app.css">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../app.css?v=2">
 </head>
 <body class="solcal">
 <!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
 <div class="hero" aria-hidden="true">
   <video muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback
-         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1" poster="header.jpg">
+         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1">
+    <source src="header-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
     <source src="header.mp4" type="video/mp4">
   </video>
   <div class="shield"></div>
@@ -44,6 +46,6 @@
 <p class="note">AI는 틀릴 수 있으니 저장하기 전에 날짜와 시간을 확인해 주세요. 말로 넣을 때는 Apple의 음성 인식을 써요. 기기에 따라 Apple 서버를 거칠 수 있어요.</p>
 <p class="foot">궁금한 점은 <a href="support.html">지원 페이지</a>에서 물어봐 주세요.</p>
 </div>
-<script src="../hero.js"></script>
+<script src="../hero.js?v=2"></script>
 </body>
 </html>

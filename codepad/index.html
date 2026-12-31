@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CodePad — Code viewer &amp; editor for iOS</title>
 <meta name="description" content="A code viewer and editor for iPhone and iPad that opens the original file.">
-<link rel="stylesheet" href="../app.css">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../app.css?v=2">
 </head>
 <body class="codepad">
 <!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
 <div class="hero" aria-hidden="true">
   <video muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback
-         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1" poster="header.jpg">
+         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1">
+    <source src="header-dark.mp4" type="video/mp4" media="(prefers-color-scheme: dark)">
     <source src="header.mp4" type="video/mp4">
   </video>
   <div class="shield"></div>
@@ -21,7 +23,7 @@
 <h1>CodePad</h1>
 <p class="tag">A code viewer and editor for iPhone and iPad.</p>
 <div class="lede"><p>CodePad opens the file you picked, not a copy of it. Edit, save, and the change is in the original, wherever that lives: iCloud Drive, Dropbox, Working Copy, or a USB drive.</p></div>
-<p class="btns"><a class="btn" href="https://apps.apple.com/app/id6792992917">View on the App Store</a><a class="btn ghost" href="support.html">Support</a><a class="btn ghost" href="privacy.html">Privacy</a></p>
+<p class="btns"><a class="btn" href="https://apps.apple.com/app/id6792992917">App Store</a><a class="btn ghost" href="support.html">Support</a><a class="btn ghost" href="privacy.html">Privacy</a></p>
 
 <h2>What it does</h2>
 <ul class="plain">
@@ -40,6 +42,6 @@
 <p>CodePad isn't a terminal, a 3D viewer, or an IDE that builds and debugs. It's for looking at a file on your phone, or fixing one line in it.</p>
 <p class="foot">Questions or bugs? The <a href="support.html">support page</a> has answers and a feedback form.</p>
 </div>
-<script src="../hero.js"></script>
+<script src="../hero.js?v=2"></script>
 </body>
 </html>

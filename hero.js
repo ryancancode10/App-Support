@@ -9,6 +9,8 @@
     var p = video.play(); if (p) p.catch(function () {});   // 저전력 모드에서는 첫 장면 그림이 남는다
   }
   still.addEventListener('change', apply); apply();
+  // 보는 중에 밝기 모드가 바뀌면 그 모드의 영상으로 갈아 끼운다.
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () { video.load(); apply(); });
   document.addEventListener('visibilitychange', function () { if (!document.hidden) apply(); });
   ['contextmenu', 'dragstart'].forEach(function (e) { box.addEventListener(e, function (ev) { ev.preventDefault(); }); });
   video.addEventListener('webkitbeginfullscreen', function () { video.webkitExitFullscreen(); });
