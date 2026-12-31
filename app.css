@@ -11,7 +11,7 @@ body.solum, body.solcal { --accent: #4166BE; --hero: #dfe8fa; }
     --bg: #0b0f19; --surface: rgba(255,255,255,0.05); --line: rgba(255,255,255,0.08);
     --text: #f3f4f6; --body: #c9d1d9; --muted: #9aa4b2; --onAccent: #0b1220;
   }
-  body.codepad { --accent: #6fcf97; --hero: #0d110f; }
+  body.codepad { --accent: #6fcf97; --hero: #0a1020; }
   body.solum, body.solcal { --accent: #9DB9F5; --hero: #0a1020; }
 }
 * { box-sizing: border-box; }
@@ -33,7 +33,7 @@ html[lang="ko"] body { word-break: keep-all; overflow-wrap: anywhere; }
 .solum .hero { background-image: url(solum/header.jpg); }
 .solcal .hero { background-image: url(solcal/header.jpg); }
 @media (prefers-color-scheme: dark) {
-  .codepad .hero { background-image: url(codepad/header-dark.jpg); }
+  .codepad .hero { background-image: url(codepad/header-dark.jpg?v=5); }
   .solum .hero { background-image: url(solum/header-dark.jpg); }
   .solcal .hero { background-image: url(solcal/header-dark.jpg); }
 }
