@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-ko="Solum 지원">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Solum — Support</title>
-<meta name="description" content="Help and feedback for Solum.">
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="../app.css?v=2">
+<title>Solum Support</title>
+<link rel="stylesheet" href="../app.css?v=3">
+<script src="../lang.js?v=3"></script>
 </head>
 <body class="solum">
 <!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
@@ -19,87 +19,100 @@
   <div class="shield"></div>
 </div>
 <div class="wrap">
-  <a class="back" href="../index.html">&larr; Apps</a>
-<h1>Solum Support</h1>
-<p class="tag">Stuck on something? Start here. If it isn't covered, write to me.</p>
+<main class="en" lang="en">
+<a class="back" href="../index.html">&larr; Apps</a>
+<h1>Support</h1>
+<p class="tag">Tell me your device, iOS version, and the model you used.</p>
 <p class="btns"><a class="btn" href="https://forms.gle/Jm3jDNEy9FcMm2is7">Send feedback</a></p>
-<p class="note">It helps to mention your device, your iOS version, and the model you were using. Please don't include API keys.</p>
-
-<h2>Getting started</h2>
 <details>
-  <summary>Which model should I download first?</summary>
-  <p>Open the Models screen and pick one of the recommendations that is marked as fitting your device easily. Smaller models, under about 2&nbsp;GB, download faster and reply faster. Larger ones answer better but need more memory. You can delete a model at any time.</p>
-  <p>If your device supports Apple Intelligence, you can also use Apple's built-in model.</p>
+  <summary>Which model should I download?</summary>
+  <p>Pick a recommended model marked as fitting your device. Models under 2&nbsp;GB are faster. Larger ones answer better but need more memory.</p>
 </details>
 <details>
-  <summary>Does Solum work offline?</summary>
-  <p>Yes, with an on-device model. Download and select it while you're online, and then it works in airplane mode. Cloud models, web search and weather need a connection.</p>
+  <summary>Does it work offline?</summary>
+  <p>Yes, with an on-device model. Cloud models, web search, and weather need internet.</p>
 </details>
 <details>
-  <summary>Can I use Solum on a Mac?</summary>
-  <p>You can run the iPad app on a Mac with Apple silicon.</p>
+  <summary>The app quits while loading a model.</summary>
+  <p>The model is probably too large for your device. Try a smaller one, or lower the context length in Settings.</p>
 </details>
 <details>
-  <summary>Does Solum cost anything?</summary>
-  <p>No. There is no subscription and nothing to unlock. If you connect a cloud provider with your own key, that provider bills you directly.</p>
-</details>
-
-<h2>When something goes wrong</h2>
-<details>
-  <summary>The app quit while loading a model.</summary>
-  <p>The model was probably too large for the memory your device can give one app. Pick a model marked as fitting, or lower the context length in Settings. Closing other apps can help too.</p>
+  <summary>Replies are slow.</summary>
+  <p>Try a smaller model or start a new chat.</p>
 </details>
 <details>
-  <summary>Replies are slow, or my phone gets warm.</summary>
-  <p>Running a model is hard work for a phone. Try a smaller model, or start a new chat, because long chats take longer to process. Also check that Metal (GPU) acceleration is on in Settings.</p>
+  <summary>A download stopped.</summary>
+  <p>Check your connection and storage, then tap the model again.</p>
 </details>
 <details>
-  <summary>A download failed or stopped.</summary>
-  <p>Check your connection and free storage, then tap the model to try again. Downloads keep going in the background, and you can pause and resume them on the Models screen.</p>
-</details>
-<details>
-  <summary>The AI gave a wrong or offensive answer.</summary>
-  <p>AI makes mistakes, so please check anything important. To report an answer, tap the flag under it. Solum copies the answer and opens the feedback form, where you can paste it.</p>
-</details>
-
-<h2>Chatting</h2>
-<details>
-  <summary>How do I send a photo or a voice message?</summary>
-  <p>Models with a Vision badge accept photos. Tap the paperclip in the chat bar. Models with a Voice Input badge can listen to a recording. With any other model, the microphone turns your speech into text.</p>
-</details>
-<details>
-  <summary>How do I use my own API key?</summary>
-  <p>In Settings, add a key from a provider where you already have an account. Its models then appear in the same list. Solum shows you what will be sent and asks before connecting.</p>
+  <summary>How do I add an API key?</summary>
+  <p>Open Settings and choose a provider. Its models then appear in the model list.</p>
 </details>
 <details>
   <summary>How do I keep a chat private?</summary>
-  <p>Choose an on-device model and leave web search and other online tools off. To keep a chat out of Solum's memory, turn on Secret mode. Secret mode only affects memory, so a cloud model still sends the chat to its provider.</p>
+  <p>Use an on-device model with online tools off. Secret mode keeps a chat out of memory, but cloud models still receive it.</p>
 </details>
 <details>
-  <summary>What does Solum remember about me?</summary>
-  <p>Only the notes it has saved, which you can read and delete in Settings. They are stored on your device. If you use a cloud model, they can be sent along with the chat.</p>
+  <summary>Where is my alarm?</summary>
+  <p>Alarms set in Solum do not appear in the Clock app. Ask “What alarms do I have?”</p>
 </details>
 <details>
-  <summary>Can I connect an MCP server?</summary>
-  <p>Yes, in Settings. The address must start with https. The server receives the tool requests the assistant makes, so add only servers you trust.</p>
-</details>
-
-<h2>Alarms</h2>
-<details>
-  <summary>I can't find my alarm in the Clock app.</summary>
-  <p>Alarms set in Solum belong to Solum, so they don't appear in Clock. They still ring in silent mode and Focus. To see them, ask “What alarms do I have?” To stop one, ask “Cancel the 7am alarm.”</p>
+  <summary>How do I report an answer?</summary>
+  <p>Tap the flag under the answer, then paste it into the form.</p>
 </details>
 <details>
-  <summary>Why does it ask before cancelling a repeating alarm?</summary>
-  <p>iOS can't skip just one day of a repeating alarm. Cancelling ends the whole repeat, so Solum checks with you first. If the alarm is ringing now, saying “stop” only silences it.</p>
+  <summary>Does it work on a Mac?</summary>
+  <p>Yes, the iPad app runs on Macs with Apple silicon.</p>
 </details>
-
-<h2>Privacy</h2>
+</main>
+<main class="ko" lang="ko">
+<a class="back" href="../index.html">&larr; 앱</a>
+<h1>지원</h1>
+<p class="tag">기기와 iOS 버전, 쓰던 모델을 알려 주세요.</p>
+<p class="btns"><a class="btn" href="https://forms.gle/Jm3jDNEy9FcMm2is7">의견 보내기</a></p>
 <details>
-  <summary>Is my data sent anywhere?</summary>
-  <p>Nothing is sent to me by the app. Chats with an on-device model stay on your device. Cloud models, web search, weather, downloads and some dictation use other companies' services. The <a href="privacy.html">privacy policy</a> lists each one.</p>
+  <summary>어떤 모델을 받을까요?</summary>
+  <p>추천 모델 중 기기에 맞다고 표시된 것을 고르세요. 2GB 이하는 빠르고, 큰 모델은 답이 더 좋지만 메모리를 많이 써요.</p>
 </details>
+<details>
+  <summary>인터넷 없이 되나요?</summary>
+  <p>기기용 모델은 돼요. 클라우드 모델, 웹 검색, 날씨는 인터넷이 필요해요.</p>
+</details>
+<details>
+  <summary>모델을 불러오다가 앱이 꺼져요.</summary>
+  <p>모델이 기기보다 클 가능성이 높아요. 더 작은 모델을 쓰거나 설정에서 컨텍스트 길이를 줄여 보세요.</p>
+</details>
+<details>
+  <summary>답이 느려요.</summary>
+  <p>더 작은 모델을 쓰거나 새 대화를 시작하세요.</p>
+</details>
+<details>
+  <summary>다운로드가 멈췄어요.</summary>
+  <p>인터넷 연결과 저장 공간을 확인하고 모델을 다시 누르세요.</p>
+</details>
+<details>
+  <summary>API 키는 어디에 넣나요?</summary>
+  <p>설정에서 회사를 골라 넣으세요. 그 회사 모델이 목록에 나와요.</p>
+</details>
+<details>
+  <summary>대화를 밖으로 보내고 싶지 않아요.</summary>
+  <p>기기용 모델을 쓰고 온라인 도구를 끄세요. 시크릿 모드는 기억에 남기지 않는 기능이라, 클라우드 모델에는 그대로 전송돼요.</p>
+</details>
+<details>
+  <summary>알람이 시계 앱에 없어요.</summary>
+  <p>Solum에서 맞춘 알람은 시계 앱에 나오지 않아요. “알람 뭐 있어?”라고 물어보세요.</p>
+</details>
+<details>
+  <summary>답변을 신고하려면?</summary>
+  <p>답 아래 깃발을 누르고 양식에 붙여 넣으세요.</p>
+</details>
+<details>
+  <summary>맥에서도 되나요?</summary>
+  <p>Apple 칩이 있는 맥에서 아이패드 앱으로 쓸 수 있어요.</p>
+</details>
+</main>
+<p class="foot"><a href="?lang=ko" class="en">한국어</a><a href="?lang=en" class="ko">English</a></p>
 </div>
-<script src="../hero.js?v=2"></script>
+<script src="../hero.js?v=3"></script>
 </body>
 </html>

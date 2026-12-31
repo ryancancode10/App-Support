@@ -1,40 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-ko="앱">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>rcchoi — Apps</title>
-<link rel="stylesheet" href="app.css?v=2">
+<meta name="color-scheme" content="light dark">
+<title>Apps</title>
+<link rel="stylesheet" href="app.css?v=3">
+<script src="lang.js?v=3"></script>
 </head>
-<body>
-<div class="wrap apps">
-  <h1>Apps</h1>
-  <p class="tag">By rcchoi</p>
-
-  <div class="app codepad">
-    <a href="codepad/index.html" tabindex="-1" aria-hidden="true"><img src="codepad/icon.png" alt="" width="68" height="68"></a>
-    <div>
-      <h2><a href="codepad/index.html">CodePad</a></h2>
-      <p>A code viewer and editor for iPhone and iPad. Opens the original file, not a copy.</p>
-      <div class="links"><a href="codepad/support.html">Support</a><a href="codepad/privacy.html">Privacy</a></div>
-    </div>
-  </div>
-  <div class="app solum">
-    <a href="solum/index.html" tabindex="-1" aria-hidden="true"><img src="solum/icon.png" alt="" width="68" height="68"></a>
-    <div>
-      <h2><a href="solum/index.html">Solum</a></h2>
-      <p>AI chat for iPhone and iPad. Run open models on your device, or connect your own API key.</p>
-      <div class="links"><a href="solum/support.html">Support</a><a href="solum/privacy.html">Privacy</a></div>
-    </div>
-  </div>
-  <div class="app solcal" lang="ko">
-    <a href="solcal/index.html" tabindex="-1" aria-hidden="true"><img src="solcal/icon.png" alt="" width="68" height="68"></a>
-    <div>
-      <h2><a href="solcal/index.html">Solcal</a></h2>
-      <p>말하거나 적으면 일정이 되는 아이폰 캘린더예요. 출시 준비 중이에요.</p>
-      <div class="links"><a href="solcal/support.html">지원</a><a href="solcal/privacy.html">개인정보 처리방침</a></div>
-    </div>
-  </div>
+<body class="home">
+<div class="wrap">
+<h1><span class="en">Apps</span><span class="ko" lang="ko">앱</span></h1>
+<a class="app" href="codepad/index.html">
+  <picture><source srcset="codepad/icon-dark.png" media="(prefers-color-scheme: dark)"><img src="codepad/icon.png" alt="" width="64" height="64"></picture>
+  <span><b>CodePad</b><i class="en">Code viewer and editor</i><i class="ko" lang="ko">코드 뷰어·편집기</i></span>
+  <em class="en">View</em><em class="ko" lang="ko">보기</em>
+</a>
+<a class="app" href="solum/index.html">
+  <picture><source srcset="solum/icon-dark.png" media="(prefers-color-scheme: dark)"><img src="solum/icon.png" alt="" width="64" height="64"></picture>
+  <span><b>Solum</b><i class="en">AI chat on your device</i><i class="ko" lang="ko">기기에서 실행되는 AI 채팅</i></span>
+  <em class="en">View</em><em class="ko" lang="ko">보기</em>
+</a>
+<a class="app" href="solcal/index.html">
+  <picture><source srcset="solcal/icon-dark.png" media="(prefers-color-scheme: dark)"><img src="solcal/icon.png" alt="" width="64" height="64"></picture>
+  <span><b>Solcal</b><i class="en">A calendar you can talk to</i><i class="ko" lang="ko">말로 쓰는 캘린더</i></span>
+  <em class="en">View</em><em class="ko" lang="ko">보기</em>
+</a>
+<p class="foot"><a href="?lang=ko" class="en">한국어</a><a href="?lang=en" class="ko">English</a></p>
 </div>
+
 </body>
 </html>

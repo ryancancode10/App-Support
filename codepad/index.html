@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-ko="CodePad">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CodePad — Code viewer &amp; editor for iOS</title>
-<meta name="description" content="A code viewer and editor for iPhone and iPad that opens the original file.">
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="../app.css?v=2">
+<title>CodePad</title>
+<link rel="stylesheet" href="../app.css?v=3">
+<script src="../lang.js?v=3"></script>
 </head>
 <body class="codepad">
 <!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
@@ -19,29 +19,36 @@
   <div class="shield"></div>
 </div>
 <div class="wrap">
-  <a class="back" href="../index.html">&larr; Apps</a>
+<main class="en" lang="en">
+<a class="back" href="../index.html">&larr; Apps</a>
 <h1>CodePad</h1>
-<p class="tag">A code viewer and editor for iPhone and iPad.</p>
-<div class="lede"><p>CodePad opens the file you picked, not a copy of it. Edit, save, and the change is in the original, wherever that lives: iCloud Drive, Dropbox, Working Copy, or a USB drive.</p></div>
+<p class="tag">Code viewer and editor for iPhone and iPad</p>
 <p class="btns"><a class="btn" href="https://apps.apple.com/app/id6792992917">App Store</a><a class="btn ghost" href="support.html">Support</a><a class="btn ghost" href="privacy.html">Privacy</a></p>
-
-<h2>What it does</h2>
 <ul class="plain">
-  <li><b>Opens anything that is text</b><span>There is no list of allowed extensions. Pick any file and CodePad works out how to show it from what's inside.</span></li>
-  <li><b>Tabs</b><span>Keep several files open. Swipe the file name to move between them, or tap the tab button for the list. They come back the next time you open the app.</span></li>
-  <li><b>Syntax highlighting</b><span>Swift, Python, JavaScript and TypeScript, C and C++, Objective-C, Java, Kotlin, C#, Go, Rust, PHP, Ruby, shell, SQL, CSS, JSON, XML, YAML, and config formats like TOML, INI and Dockerfile.</span></li>
-  <li><b>Shows pages, tables and pictures</b><span>Markdown is drawn as a page. CSV and TSV become tables. Images, PDF, SVG and HTML are shown as themselves.</span></li>
-  <li><b>Runs HTML offline</b><span>Preview a web page or a small web game with its scripts running. Internet access is blocked during preview, so an opened file can't send anything out. The page stays open when you resize the window.</span></li>
-  <li><b>CAD and simulation files</b><span>STEP (.step, .stp, .p21, IFC) and VTK (.vtk, .vtu, .vtp, .vts) open as text, with highlighting built for them. CodePad doesn't draw the 3D model.</span></li>
-  <li><b>Edits in place</b><span>One tap to edit, with undo and redo. Files up to 32&nbsp;MB can be edited (4&nbsp;MB before version 1.4.1). Larger files open read-only, so a save can never cut them short.</span></li>
-  <li><b>Makes new files</b><span>Type a name and choose where it goes. The file is created in that place, so you can find it later in the Files app or on your Mac.</span></li>
-  <li><b>Takes code from other apps</b><span>Share a code file to CodePad, or tap the CodePad button on a code block in Solum.</span></li>
+  <li><b>Edits the original</b><span>Saves to the file you opened, in iCloud Drive or anywhere in Files.</span></li>
+  <li><b>Highlights code</b><span>Swift, Python, JavaScript, C, JSON, YAML, and more.</span></li>
+  <li><b>Shows documents</b><span>Markdown, CSV, images, PDF, and SVG.</span></li>
+  <li><b>Runs HTML offline</b><span>Pages and small web games, with internet access blocked.</span></li>
+  <li><b>Opens CAD text</b><span>STEP and VTK files as highlighted text. No 3D view.</span></li>
+  <li><b>Handles large files</b><span>Edits up to 32&nbsp;MB. Larger files are read-only.</span></li>
 </ul>
-
-<h2>What it is not</h2>
-<p>CodePad isn't a terminal, a 3D viewer, or an IDE that builds and debugs. It's for looking at a file on your phone, or fixing one line in it.</p>
-<p class="foot">Questions or bugs? The <a href="support.html">support page</a> has answers and a feedback form.</p>
+</main>
+<main class="ko" lang="ko">
+<a class="back" href="../index.html">&larr; 앱</a>
+<h1>CodePad</h1>
+<p class="tag">아이폰과 아이패드용 코드 뷰어·편집기</p>
+<p class="btns"><a class="btn" href="https://apps.apple.com/app/id6792992917">App Store</a><a class="btn ghost" href="support.html">지원</a><a class="btn ghost" href="privacy.html">개인정보</a></p>
+<ul class="plain">
+  <li><b>원본을 바로 고쳐요</b><span>iCloud Drive든 파일 앱 어디든, 연 파일에 그대로 저장돼요.</span></li>
+  <li><b>코드에 색을 입혀요</b><span>Swift, Python, JavaScript, C, JSON, YAML 등.</span></li>
+  <li><b>문서도 보여요</b><span>마크다운, CSV, 이미지, PDF, SVG.</span></li>
+  <li><b>HTML을 실행해요</b><span>웹 페이지와 작은 웹 게임. 인터넷은 막혀 있어요.</span></li>
+  <li><b>CAD 파일을 글로 열어요</b><span>STEP과 VTK. 3D로 보여 주지는 않아요.</span></li>
+  <li><b>큰 파일도 열어요</b><span>32MB까지 고칠 수 있고, 더 크면 읽기만 돼요.</span></li>
+</ul>
+</main>
+<p class="foot"><a href="?lang=ko" class="en">한국어</a><a href="?lang=en" class="ko">English</a></p>
 </div>
-<script src="../hero.js?v=2"></script>
+<script src="../hero.js?v=3"></script>
 </body>
 </html>

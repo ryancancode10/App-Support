@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-ko="CodePad 지원">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CodePad — Support</title>
-<meta name="description" content="Help and feedback for CodePad.">
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="../app.css?v=2">
+<title>CodePad Support</title>
+<link rel="stylesheet" href="../app.css?v=3">
+<script src="../lang.js?v=3"></script>
 </head>
 <body class="codepad">
 <!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
@@ -19,56 +19,76 @@
   <div class="shield"></div>
 </div>
 <div class="wrap">
-  <a class="back" href="../index.html">&larr; Apps</a>
-<h1>CodePad Support</h1>
-<p class="tag">Stuck on something? Start here. If it isn't covered, write to me.</p>
+<main class="en" lang="en">
+<a class="back" href="../index.html">&larr; Apps</a>
+<h1>Support</h1>
+<p class="tag">Tell me your device and iOS version, and what went wrong.</p>
 <p class="btns"><a class="btn" href="https://forms.gle/Jm3jDNEy9FcMm2is7">Send feedback</a></p>
-<p class="note">It helps to mention your device, your iOS version, and what you tapped just before the problem.</p>
-
-<h2>Opening files</h2>
 <details>
-  <summary>Which files can CodePad open?</summary>
-  <p>Anything that is text, whatever its extension. Code is highlighted, Markdown is drawn as a page, and CSV and TSV become tables. Images, PDF, SVG and HTML are shown as themselves.</p>
-  <p>STEP and VTK files open as text. If a VTK file is binary, export it again as ASCII. If a file is neither text nor something CodePad can draw, the app tells you.</p>
+  <summary>Which files can I open?</summary>
+  <p>Any text file, plus Markdown, CSV, images, PDF, SVG, and HTML. Binary VTK files need to be exported as ASCII first.</p>
 </details>
 <details>
-  <summary>Can I send code to CodePad from another app?</summary>
-  <p>Yes. Share the file and choose CodePad, or tap the CodePad button on a code block in Solum. A code block can be up to 512&nbsp;KB. For anything bigger, share it as a file.</p>
+  <summary>Does editing change the original?</summary>
+  <p>Yes. Duplicate the file in the Files app first if you want to keep the old version.</p>
 </details>
 <details>
-  <summary>My web page is missing images or styles.</summary>
-  <p>HTML preview has no internet access, so images, fonts and scripts from the web won't load. iOS also gives CodePad only the one file you picked, so a separate file next to it, like style.css, can't be read.</p>
-  <p>To fix it, put the CSS and JavaScript inside the HTML file and embed the images.</p>
-</details>
-
-<h2>Editing and saving</h2>
-<details>
-  <summary>Does editing change my original file?</summary>
-  <p>Yes. Saving writes straight to the original. If you want to keep the old version, duplicate the file in the Files app first.</p>
+  <summary>Why can't I edit a file?</summary>
+  <p>Files over 32&nbsp;MB are read-only. The limit was 4&nbsp;MB before version 1.4.1.</p>
 </details>
 <details>
-  <summary>Why can't I edit this file?</summary>
-  <p>It may be too large. CodePad 1.4.1 can edit files up to 32&nbsp;MB, and earlier versions up to 4&nbsp;MB. Larger files open read-only so that saving can't cut them short. If yours is smaller than that, check for an update in the App Store.</p>
+  <summary>How do I undo?</summary>
+  <p>Use the arrows while editing. X closes editing and restores the file to how it was when you started.</p>
 </details>
 <details>
-  <summary>How do I undo a change?</summary>
-  <p>Use the undo and redo arrows while editing. Tapping X leaves editing and puts the file back to how it was when you started.</p>
+  <summary>Why is my web page missing images or styles?</summary>
+  <p>Preview has no internet access and can read only the file you opened. Put the CSS, JavaScript, and images inside the HTML file.</p>
 </details>
 <details>
-  <summary>Can I make a new file?</summary>
-  <p>Yes. Tap the pencil-and-square button next to the file button, type a name, and choose where to put it.</p>
+  <summary>How do I send code from another app?</summary>
+  <p>Share the file to CodePad, or tap the CodePad button on a code block in Solum (up to 512&nbsp;KB).</p>
 </details>
-
-<h2>Everything else</h2>
 <details>
   <summary>How do I leave full screen on iPhone?</summary>
   <p>Shake your iPhone.</p>
 </details>
+</main>
+<main class="ko" lang="ko">
+<a class="back" href="../index.html">&larr; 앱</a>
+<h1>지원</h1>
+<p class="tag">기기와 iOS 버전, 어떤 문제였는지 알려 주세요.</p>
+<p class="btns"><a class="btn" href="https://forms.gle/Jm3jDNEy9FcMm2is7">의견 보내기</a></p>
 <details>
-  <summary>Are my files uploaded anywhere?</summary>
-  <p>Not by CodePad. If the file lives in a service such as iCloud Drive, that service may sync it. The <a href="privacy.html">privacy policy</a> has the details.</p>
+  <summary>어떤 파일을 열 수 있어요?</summary>
+  <p>글로 된 파일은 모두 열려요. 마크다운, CSV, 이미지, PDF, SVG, HTML도 돼요. 바이너리 VTK는 ASCII로 다시 내보내야 해요.</p>
 </details>
+<details>
+  <summary>고치면 원본이 바뀌나요?</summary>
+  <p>네. 이전 내용을 남기려면 파일 앱에서 먼저 복제하세요.</p>
+</details>
+<details>
+  <summary>파일을 고칠 수 없어요.</summary>
+  <p>32MB가 넘으면 읽기만 돼요. 1.4.1 이전 버전은 4MB까지예요.</p>
+</details>
+<details>
+  <summary>되돌리고 싶어요.</summary>
+  <p>편집 중에 화살표를 누르세요. X를 누르면 편집을 시작하기 전으로 돌아가요.</p>
+</details>
+<details>
+  <summary>웹 페이지에 그림이나 스타일이 안 나와요.</summary>
+  <p>미리보기는 인터넷이 막혀 있고, 연 파일 하나만 읽을 수 있어요. CSS, JavaScript, 그림을 HTML 파일 안에 넣어 주세요.</p>
+</details>
+<details>
+  <summary>다른 앱에서 코드를 보내려면?</summary>
+  <p>파일을 CodePad로 공유하거나, Solum 코드 블록의 CodePad 버튼을 누르세요. 버튼은 512KB까지 돼요.</p>
+</details>
+<details>
+  <summary>아이폰 전체 화면에서 나가려면?</summary>
+  <p>아이폰을 흔드세요.</p>
+</details>
+</main>
+<p class="foot"><a href="?lang=ko" class="en">한국어</a><a href="?lang=en" class="ko">English</a></p>
 </div>
-<script src="../hero.js?v=2"></script>
+<script src="../hero.js?v=3"></script>
 </body>
 </html>

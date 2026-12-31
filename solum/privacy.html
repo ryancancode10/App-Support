@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-ko="Solum 개인정보 처리방침">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Solum — Privacy Policy</title>
-<meta name="description" content="What Solum keeps on your device and what can leave it.">
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="../app.css?v=2">
+<title>Solum Privacy Policy</title>
+<link rel="stylesheet" href="../app.css?v=3">
+<script src="../lang.js?v=3"></script>
 </head>
 <body class="solum">
 <!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
@@ -19,80 +19,128 @@
   <div class="shield"></div>
 </div>
 <div class="wrap">
-  <a class="back" href="../index.html">&larr; Apps</a>
-<h1>Solum Privacy Policy</h1>
-<p class="date">Effective December 31, 2026</p>
-<div class="highlight"><p>Solum has no server of its own, no accounts, no ads, no analytics, and no tracking. I don't receive your chats. Some features connect your device directly to another company's service. This page lists each one, what it sends, and when.</p></div>
-<p>Solum is made and run by rcchoi, an independent developer ("I" on this page). This policy covers the Solum app for iPhone and iPad, including when the iPad app runs on a Mac.</p>
-
-<h2>What stays on your device</h2>
-<p>Your chats, attachments, settings, saved memories, and downloaded models are stored on your device. With an on-device model, your messages, photos, recordings, and the replies are processed there too, and it works with no network at all.</p>
-
-<h2>What can leave your device</h2>
+<main class="en" lang="en">
+<a class="back" href="../index.html">&larr; Apps</a>
+<h1>Privacy Policy</h1>
+<p class="date">Effective December 31, 2026 · rcchoi, independent developer</p>
+<div class="lede"><p>Solum does not send your chats to its developer. It has no server, accounts, ads, or tracking. Some features send data to other companies, listed below.</p></div>
+<h2>On your device</h2>
+<p>Chats, attachments, settings, memories, and models are stored on your device. On-device models process everything there.</p>
+<h2>Sent to other companies</h2>
 <dl>
-  <dt><strong>On-device models</strong></dt>
-  <dd><span class="no">No.</span> Your chat is processed on your device.</dd>
-  <dt><strong>Cloud models</strong><br>only with your own API key</dt>
-  <dd><span class="yes">Yes.</span> Your messages, the photos, files and recordings you attach, tool results, and saved memories used in the chat go to the provider you chose, so it can write the reply. Solum asks for your permission first, for each provider.</dd>
-  <dt><strong>Web search</strong><br>off until you turn it on</dt>
-  <dd><span class="yes">Yes.</span> The search words go to DuckDuckGo and Google News, or to Exa, Tavily or Brave Search if you add a key for one of them. Your whole chat is not sent.</dd>
-  <dt><strong>MCP servers</strong><br>only ones you add</dt>
-  <dd><span class="yes">Yes.</span> When the assistant uses a server's tools, its requests go to that server. They can include parts of your chat. Solum asks before connecting.</dd>
+  <dt><strong>Cloud models</strong></dt>
+  <dd>Messages, attachments, tool results, and memories used in the chat go to the provider whose API key you added. Solum asks first.</dd>
+  <dt><strong>Web search</strong></dt>
+  <dd>Search words go to DuckDuckGo and Google News, or to Exa, Tavily, or Brave with your key. Off by default.</dd>
+  <dt><strong>MCP servers</strong></dt>
+  <dd>Tool requests, which can include parts of your chat, go to servers you add. Solum asks first.</dd>
   <dt><strong>Dictation</strong></dt>
-  <dd><strong>It depends.</strong> Solum uses Apple's speech recognition, on your device when it supports your language. If it doesn't, your speech may be sent to Apple. If you choose cloud dictation, the recording goes to OpenAI or Groq with your own key.</dd>
+  <dd>Apple's speech recognition runs on your device when it supports your language. Otherwise your speech may go to Apple. Cloud dictation sends the recording to OpenAI or Groq.</dd>
   <dt><strong>Reading aloud</strong></dt>
-  <dd><span class="no">No.</span> On-device voices send nothing. If you choose a cloud voice, the reply text goes to OpenAI with your own key.</dd>
-  <dt><strong>Making pictures</strong><br>off until you turn it on</dt>
-  <dd><span class="yes">Yes.</span> Your description, and any photo you ask to change, goes to OpenAI or Google Gemini with your own key.</dd>
+  <dd>On-device voices send nothing. A cloud voice sends the reply to OpenAI.</dd>
+  <dt><strong>Making pictures</strong></dt>
+  <dd>Your description and any photo to change go to OpenAI or Google Gemini. Off by default.</dd>
   <dt><strong>Weather</strong></dt>
-  <dd><span class="yes">Yes.</span> A place name, or your approximate location if you allow it, goes to Apple's WeatherKit.</dd>
-  <dt><strong>Finding and downloading models and voices</strong></dt>
-  <dd><span class="yes">Yes.</span> Your model search words and download requests go to Hugging Face. As with any website, it can see your IP address. Your chats are not sent.</dd>
-  <dt><strong>Opening code in CodePad</strong></dt>
-  <dd><span class="no">No.</span> The code goes straight to the CodePad app on the same device.</dd>
+  <dd>A place name, or your approximate location if allowed, goes to Apple WeatherKit.</dd>
+  <dt><strong>Model and voice downloads</strong></dt>
+  <dd>Model searches and downloads go to Hugging Face, which can see your IP address.</dd>
   <dt><strong>Reporting an answer</strong></dt>
-  <dd><strong>Only if you submit it.</strong> The flag button copies the answer and opens the feedback form. Nothing is sent until you paste it and submit.</dd>
+  <dd>The flag button copies the answer and opens the feedback form. Nothing is sent until you submit it.</dd>
 </dl>
-
-<h2>Cloud providers you can connect</h2>
-<p>Anthropic, OpenAI, Google Gemini, xAI, Moonshot, Z.ai, DeepSeek, Alibaba Cloud (Qwen), NVIDIA, Groq, Together, and OpenRouter. Solum contacts a provider only if you add a key for it.</p>
-<p>These companies may be in a different country from you. Their own privacy policies decide how long they keep what they receive and whether they use it to train models. I can't see or delete data they hold, so please read a provider's policy before you connect it. If you'd rather not send your chats to anyone, use an on-device model.</p>
-
+<h2>Cloud providers</h2>
+<p>Anthropic, OpenAI, Google Gemini, xAI, Moonshot, Z.ai, DeepSeek, Alibaba Cloud (Qwen), NVIDIA, Groq, Together, OpenRouter.</p>
+<p>Data goes only to providers you add, and may leave your country. Each provider's own policy decides how long it is kept and whether it is used for training.</p>
 <h2>API keys</h2>
-<p>API keys and MCP access tokens are stored in the iOS Keychain on your device and are not synced through iCloud Keychain. Each one is used only to connect to the service it belongs to.</p>
-
+<p>API keys and MCP tokens are stored in the iOS Keychain. They are not synced through iCloud Keychain and are used only with the service they belong to.</p>
 <h2>Permissions</h2>
-<p>All of these are optional. If you say no, the rest of the app keeps working.</p>
-<ul>
-  <li><strong>Microphone and Speech Recognition:</strong> to dictate, or to record a message for a model that can listen.</li>
-  <li><strong>Camera:</strong> to take a photo to attach. <strong>Photos:</strong> only to save a picture when you ask.</li>
-  <li><strong>Location:</strong> only to answer a question about the weather where you are.</li>
-  <li><strong>Calendar:</strong> only to add an event you ask for. Solum can't read your calendar.</li>
-  <li><strong>Reminders:</strong> only to add a reminder you ask for. iOS shows this as full access because it has no add-only option.</li>
-  <li><strong>Alarms:</strong> to set the alarms and timers you ask for. Solum sees only its own.</li>
-  <li><strong>Notifications:</strong> to tell you a reply is ready or an API key is about to expire.</li>
-</ul>
-<p>Solum can also show timers, reply progress, and downloads on your Lock Screen. You can turn off Live Activities for Solum in the iOS Settings app.</p>
+<p>All are optional and can be changed in the iOS Settings app.</p>
+<dl>
+  <dt><strong>Microphone, Speech Recognition</strong></dt>
+  <dd>Dictation and voice messages</dd>
+  <dt><strong>Camera, Photos</strong></dt>
+  <dd>Taking a photo to attach, saving pictures</dd>
+  <dt><strong>Location</strong></dt>
+  <dd>Local weather</dd>
+  <dt><strong>Calendar, Reminders</strong></dt>
+  <dd>Adding what you ask for. Solum cannot read your calendar and does not read your reminders.</dd>
+  <dt><strong>Alarms, Notifications</strong></dt>
+  <dd>Alarms and timers, finished replies, API key expiry</dd>
+</dl>
+<h2>Deleting</h2>
+<p>You can delete chats, memories, models, and keys in the app. Erase Everything in Settings removes them together. Remove MCP servers first, so their tokens are deleted too.</p>
+<p>Do this before deleting the app, because iOS can keep Keychain items. Device backups and cloud providers may still hold earlier copies.</p>
 
-<h2>Keeping and deleting</h2>
-<p>Everything above stays on your device until you delete it. You can delete single chats, saved memories, models, and API keys in the app. <strong>Erase Everything</strong> in Solum's settings removes your chats, saved memories, models, settings, and API keys in one step. If you added an MCP server with an access token, remove that server in Settings first so its token is deleted too.</p>
-<p>Do this before you delete the app, because iOS can keep saved keys and tokens in the Keychain after an app is removed. iOS may also include Solum's data in an iCloud or computer backup, depending on your settings. Deleting something in Solum doesn't remove it from older backups or from a provider that already received it.</p>
-
-<h2>If you contact me</h2>
-<p>The <a href="support.html">support page</a> links to a feedback form hosted on Google Forms. I receive what you type into it and use it only to answer you or fix the problem you describe. I keep it only for as long as that takes, and I delete it sooner if you ask. Google also processes what you submit, under <a href="https://policies.google.com/privacy">its own privacy policy</a>. Please leave out passwords, API keys, and other people's personal information.</p>
-
-<h2>Your choices and rights</h2>
-<p>You can change Solum's permissions at any time in the iOS Settings app. You can withdraw consent for a cloud service by removing its key or turning the feature off. Because I don't receive what you do in the app, I have nothing from it to show you, correct, or delete. For feedback you sent me, you can ask to see it, correct it, delete it, or have me stop using it. Send the request through the same form, and say roughly when you wrote and what it was about so I can find it. Depending on where you live, you may also have the right to complain to your data protection authority.</p>
-
+<h2>Feedback</h2>
+<p>The feedback form runs on Google Forms. What you write is used only to reply or fix the problem, and is deleted when that is done, or earlier if you ask. Google handles it under <a href="https://policies.google.com/privacy">its own policy</a>. Please leave out passwords and API keys.</p>
+<h2>Your rights</h2>
+<p>You can ask to see, correct, or delete feedback you sent, or ask that it no longer be used. Use the <a href="https://forms.gle/Jm3jDNEy9FcMm2is7">same form</a> and say roughly when you wrote. You can also complain to your local data protection authority.</p>
 <h2>Children</h2>
-<p>Solum isn't aimed at children. Its age rating is shown on the App Store, and cloud providers have their own age limits, which you should check before adding a key. If you are under 14, please ask a parent or guardian before connecting an outside service or using the feedback form.</p>
+<p>Solum is not aimed at children. If you are under 14, ask a parent or guardian before sending feedback.</p>
+<h2>Changes</h2>
+<p>Changes are posted here with a new effective date.</p>
+</main>
+<main class="ko" lang="ko">
+<a class="back" href="../index.html">&larr; 앱</a>
+<h1>개인정보 처리방침</h1>
+<p class="date">2026년 12월 31일 시행 · 개인 개발자 rcchoi</p>
+<div class="lede"><p>Solum은 대화를 개발자에게 보내지 않아요. 서버, 계정, 광고, 추적이 없어요. 일부 기능은 다른 회사로 정보를 보내며, 아래에 모두 적었어요.</p></div>
+<h2>기기에 저장하는 정보</h2>
+<p>대화, 첨부, 설정, 기억, 모델은 기기에 저장돼요. 기기용 모델은 기기 안에서만 처리해요.</p>
+<h2>다른 회사로 보내는 정보</h2>
+<dl>
+  <dt><strong>클라우드 모델</strong></dt>
+  <dd>메시지, 첨부, 도구 결과, 대화에 쓰인 기억을 API 키를 넣은 회사로 보내요. 처음에 허락을 받아요.</dd>
+  <dt><strong>웹 검색</strong></dt>
+  <dd>검색어를 DuckDuckGo와 Google 뉴스로 보내요. 키를 넣으면 Exa, Tavily, Brave로 보내요. 처음에는 꺼져 있어요.</dd>
+  <dt><strong>MCP 서버</strong></dt>
+  <dd>도구 요청을 직접 추가한 서버로 보내요. 대화 일부가 들어갈 수 있어요. 처음에 허락을 받아요.</dd>
+  <dt><strong>받아쓰기</strong></dt>
+  <dd>기기가 언어를 지원하면 기기 안에서 처리해요. 아니면 목소리가 Apple로 갈 수 있어요. 클라우드 받아쓰기는 녹음을 OpenAI나 Groq로 보내요.</dd>
+  <dt><strong>소리로 읽기</strong></dt>
+  <dd>기기 목소리는 아무것도 보내지 않아요. 클라우드 목소리는 답을 OpenAI로 보내요.</dd>
+  <dt><strong>그림 만들기</strong></dt>
+  <dd>설명과 고칠 사진을 OpenAI나 Google Gemini로 보내요. 처음에는 꺼져 있어요.</dd>
+  <dt><strong>날씨</strong></dt>
+  <dd>지명이나, 허락한 경우 대략적인 위치를 Apple WeatherKit으로 보내요.</dd>
+  <dt><strong>모델과 목소리 받기</strong></dt>
+  <dd>모델 검색어와 다운로드 요청을 Hugging Face로 보내요. Hugging Face는 IP 주소를 볼 수 있어요.</dd>
+  <dt><strong>답변 신고</strong></dt>
+  <dd>깃발 버튼은 답을 복사하고 의견 양식을 열어요. 제출하기 전에는 아무것도 보내지 않아요.</dd>
+</dl>
+<h2>클라우드 회사</h2>
+<p>Anthropic, OpenAI, Google Gemini, xAI, Moonshot, Z.ai, DeepSeek, Alibaba Cloud (Qwen), NVIDIA, Groq, Together, OpenRouter.</p>
+<p>직접 추가한 회사로만 보내고, 해외로 갈 수 있어요. 보관 기간과 학습 사용 여부는 각 회사의 처리방침을 따라요.</p>
+<h2>API 키</h2>
+<p>API 키와 MCP 토큰은 iOS 키체인에 저장돼요. iCloud 키체인으로 동기화하지 않고, 해당 서비스에만 써요.</p>
+<h2>권한</h2>
+<p>모두 선택이고, iOS 설정 앱에서 바꿀 수 있어요.</p>
+<dl>
+  <dt><strong>마이크, 음성 인식</strong></dt>
+  <dd>받아쓰기, 음성 메시지</dd>
+  <dt><strong>카메라, 사진</strong></dt>
+  <dd>첨부할 사진 찍기, 그림 저장</dd>
+  <dt><strong>위치</strong></dt>
+  <dd>현재 위치 날씨</dd>
+  <dt><strong>캘린더, 미리 알림</strong></dt>
+  <dd>요청한 항목 추가. 캘린더는 읽을 수 없고, 미리 알림은 읽지 않아요.</dd>
+  <dt><strong>알람, 알림</strong></dt>
+  <dd>알람과 타이머, 답변 완료, API 키 만료</dd>
+</dl>
+<h2>삭제</h2>
+<p>대화, 기억, 모델, 키는 앱에서 지울 수 있어요. 설정의 모두 지우기는 한 번에 지워요. MCP 서버는 먼저 지워야 토큰도 함께 지워져요.</p>
+<p>iOS는 앱을 지워도 키체인을 남길 수 있으니 앱을 지우기 전에 하세요. 기기 백업이나 클라우드 회사에는 이전 내용이 남아 있을 수 있어요.</p>
 
-<h2>Changes to this policy</h2>
-<p>I'll post any change on this page with a new effective date. If a change means more data can leave your device, this page will say so plainly.</p>
-
-<h2>Contact</h2>
-<p>Privacy questions and requests: <a href="https://forms.gle/Jm3jDNEy9FcMm2is7">feedback form</a>.</p>
+<h2>의견</h2>
+<p>의견 양식은 Google Forms를 써요. 적은 내용은 답하거나 문제를 고치는 데만 쓰고, 끝나면 지워요. 요청하면 더 일찍 지워요. Google은 <a href="https://policies.google.com/privacy?hl=ko">자체 처리방침</a>에 따라 처리해요. 비밀번호나 API 키는 적지 마세요.</p>
+<h2>이용자의 권리</h2>
+<p>보낸 의견의 열람, 정정, 삭제, 처리 정지를 요청할 수 있어요. <a href="https://forms.gle/Jm3jDNEy9FcMm2is7">같은 양식</a>에 언제쯤 보냈는지 적어 주세요. 상담이나 신고는 <a href="https://privacy.kisa.or.kr">개인정보침해신고센터</a>(118)에서도 받아요.</p>
+<h2>어린이</h2>
+<p>Solum은 어린이를 대상으로 한 앱이 아니에요. 만 14세 미만이면 의견을 보내기 전에 보호자에게 물어보세요.</p>
+<h2>변경</h2>
+<p>내용이 바뀌면 새 시행일과 함께 여기에 올려요.</p>
+</main>
+<p class="foot"><a href="?lang=ko" class="en">한국어</a><a href="?lang=en" class="ko">English</a></p>
 </div>
-<script src="../hero.js?v=2"></script>
+<script src="../hero.js?v=3"></script>
 </body>
 </html>
