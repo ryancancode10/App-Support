@@ -4,15 +4,13 @@
   --bg: #ffffff; --surface: rgba(0,0,0,0.03); --line: rgba(0,0,0,0.09);
   --text: #111827; --body: #374151; --muted: #5b6472; --onAccent: #ffffff;
 }
-body.codepad { --accent: #2F7D4F; --hero: #e7eeea; }
-body.solum, body.solcal { --accent: #4166BE; --hero: #dfe8fa; }
+body.codepad, body.solum, body.solcal { --accent: #4166BE; --hero: #dfe8fa; }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0b0f19; --surface: rgba(255,255,255,0.05); --line: rgba(255,255,255,0.08);
     --text: #f3f4f6; --body: #c9d1d9; --muted: #9aa4b2; --onAccent: #0b1220;
   }
-  body.codepad { --accent: #6fcf97; --hero: #0a1020; }
-  body.solum, body.solcal { --accent: #9DB9F5; --hero: #0a1020; }
+  body.codepad, body.solum, body.solcal { --accent: #9DB9F5; --hero: #0a1020; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
@@ -29,11 +27,11 @@ html[lang="ko"] body { word-break: keep-all; overflow-wrap: anywhere; }
 
 /* 영상이 뜨기 전, 또는 못 뜰 때 보이는 첫 장면. */
 .hero { background-size: cover; background-position: center; }
-.codepad .hero { background-image: url(codepad/header.jpg?v=7); }
+.codepad .hero { background-image: url(codepad/header.jpg?v=8); }
 .solum .hero { background-image: url(solum/header.jpg?v=6); }
 .solcal .hero { background-image: url(solcal/header.jpg); }
 @media (prefers-color-scheme: dark) {
-  .codepad .hero { background-image: url(codepad/header-dark.jpg?v=7); }
+  .codepad .hero { background-image: url(codepad/header-dark.jpg?v=8); }
   .solum .hero { background-image: url(solum/header-dark.jpg?v=6); }
   .solcal .hero { background-image: url(solcal/header-dark.jpg); }
 }
@@ -80,8 +78,8 @@ details p { color: var(--muted); font-size: 16px; margin: 0 0 14px; }
 html[lang="en"] .ko, html[lang="ko"] .en { display: none; }
 
 /* 첫 화면. 앱스토어 목록처럼 아이콘, 이름, 한 줄 설명, 버튼. */
-.home { --accent: #0a6fe0; --pill: #eeeef0; }
-@media (prefers-color-scheme: dark) { .home { --accent: #4da3ff; --pill: #1f2430; } }
+.home { --accent: #4166BE; --pill: #eaf0fb; }
+@media (prefers-color-scheme: dark) { .home { --accent: #9DB9F5; --pill: #1a2338; } }
 .home .wrap { max-width: 560px; padding-top: 64px; }
 .home h1 { margin-bottom: 28px; }
 .app { display: flex; align-items: center; gap: 16px; padding: 12px 0; text-decoration: none; }
