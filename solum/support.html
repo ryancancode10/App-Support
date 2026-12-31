@@ -4,140 +4,100 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Solum — Support</title>
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #ffffff;
-    --surface: rgba(0,0,0,0.03);
-    --line: rgba(0,0,0,0.09);
-    --text: #111827;
-    --body: #374151;
-    --muted: #5b6472;
-    --accent: #0E6157;
-    --accentHover: #14806f;
-    --onAccent: #ffffff;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0b0f19;
-      --surface: rgba(255,255,255,0.05);
-      --line: rgba(255,255,255,0.08);
-      --text: #f3f4f6;
-      --body: #c9d1d9;
-      --muted: #8b949e;
-      --accent: #42B98B;
-      --accentHover: #5ccfa2;
-      /* 밝은 초록 위의 흰 글자는 대비가 2:1대로 무너진다. 어두운 판에서는 버튼 글자를
-         어둡게 뒤집어야 읽힌다. */
-      --onAccent: #06251f;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    padding: 48px 24px 80px;
-    line-height: 1.65;
-  }
-  .wrap { max-width: 680px; margin: 0 auto; }
-  h1 { font-size: 30px; margin: 0 0 24px; letter-spacing: -0.01em; }
-  h2 { font-size: 20px; margin: 32px 0 8px; }
-  p, li { color: var(--body); font-size: 16px; }
-  a { color: var(--accent); }
-  .back { display: inline-block; margin-bottom: 28px; color: var(--accent); text-decoration: none; font-size: 15px; }
-  .btn {
-    display: inline-block;
-    background: var(--accent);
-    color: var(--onAccent);
-    text-decoration: none;
-    font-weight: 600;
-    padding: 12px 22px;
-    border-radius: 999px;
-    margin: 8px 0 4px;
-  }
-  .btn:hover { background: var(--accentHover); }
-  details {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 14px 18px;
-    margin-bottom: 10px;
-  }
-  summary { cursor: pointer; font-weight: 600; color: var(--text); }
-  details p { margin: 10px 0 2px; font-size: 15px; }
-</style>
+<meta name="description" content="Help and feedback for Solum.">
+<link rel="stylesheet" href="../app.css">
 </head>
-<body>
+<body class="solum">
+<!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
+<div class="hero" aria-hidden="true">
+  <video muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback
+         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1" poster="header.jpg">
+    <source src="header.mp4" type="video/mp4">
+  </video>
+  <div class="shield"></div>
+</div>
 <div class="wrap">
   <a class="back" href="../index.html">&larr; Apps</a>
-  <h1>Solum Support</h1>
+<h1>Solum Support</h1>
+<p class="tag">Stuck on something? Start here. If it isn't covered, write to me.</p>
+<p class="btns"><a class="btn" href="https://forms.gle/Jm3jDNEy9FcMm2is7">Send feedback</a></p>
+<p class="note">It helps to mention your device, your iOS version, and the model you were using. Please don't include API keys.</p>
 
-  <h2>Feedback &amp; bug reports</h2>
-  <p>Found a bug, or have an idea? Send it through the feedback form — it goes straight to the developer.</p>
-  <a class="btn" href="https://forms.gle/Jm3jDNEy9FcMm2is7">Send Feedback</a>
+<h2>Getting started</h2>
+<details>
+  <summary>Which model should I download first?</summary>
+  <p>Open the Models screen and pick one of the recommendations that is marked as fitting your device easily. Smaller models, under about 2&nbsp;GB, download faster and reply faster. Larger ones answer better but need more memory. You can delete a model at any time.</p>
+  <p>If your device supports Apple Intelligence, you can also use Apple's built-in model.</p>
+</details>
+<details>
+  <summary>Does Solum work offline?</summary>
+  <p>Yes, with an on-device model. Download and select it while you're online, and then it works in airplane mode. Cloud models, web search and weather need a connection.</p>
+</details>
+<details>
+  <summary>Can I use Solum on a Mac?</summary>
+  <p>You can run the iPad app on a Mac with Apple silicon.</p>
+</details>
+<details>
+  <summary>Does Solum cost anything?</summary>
+  <p>No. There is no subscription and nothing to unlock. If you connect a cloud provider with your own key, that provider bills you directly.</p>
+</details>
 
-  <h2>FAQ</h2>
+<h2>When something goes wrong</h2>
+<details>
+  <summary>The app quit while loading a model.</summary>
+  <p>The model was probably too large for the memory your device can give one app. Pick a model marked as fitting, or lower the context length in Settings. Closing other apps can help too.</p>
+</details>
+<details>
+  <summary>Replies are slow, or my phone gets warm.</summary>
+  <p>Running a model is hard work for a phone. Try a smaller model, or start a new chat, because long chats take longer to process. Also check that Metal (GPU) acceleration is on in Settings.</p>
+</details>
+<details>
+  <summary>A download failed or stopped.</summary>
+  <p>Check your connection and free storage, then tap the model to try again. Downloads keep going in the background, and you can pause and resume them on the Models screen.</p>
+</details>
+<details>
+  <summary>The AI gave a wrong or offensive answer.</summary>
+  <p>AI makes mistakes, so please check anything important. To report an answer, tap the flag under it. Solum copies the answer and opens the feedback form, where you can paste it.</p>
+</details>
 
-  <details>
-    <summary>Which model should I download first?</summary>
-    <p>Open the Models screen and pick one of the recommendations. Each model shows a gauge for how it fits <em>your</em> device — start with one marked as fitting easily. Smaller models (under about 2&nbsp;GB) download faster and stay responsive; larger ones answer better but need more memory. You can delete any model later to free up space.</p>
-    <p>If your iPhone or iPad supports Apple Intelligence, you can also use Apple's built-in model with nothing to download at all.</p>
-  </details>
+<h2>Chatting</h2>
+<details>
+  <summary>How do I send a photo or a voice message?</summary>
+  <p>Models with a Vision badge accept photos. Tap the paperclip in the chat bar. Models with a Voice Input badge can listen to a recording. With any other model, the microphone turns your speech into text.</p>
+</details>
+<details>
+  <summary>How do I use my own API key?</summary>
+  <p>In Settings, add a key from a provider where you already have an account. Its models then appear in the same list. Solum shows you what will be sent and asks before connecting.</p>
+</details>
+<details>
+  <summary>How do I keep a chat private?</summary>
+  <p>Choose an on-device model and leave web search and other online tools off. To keep a chat out of Solum's memory, turn on Secret mode. Secret mode only affects memory, so a cloud model still sends the chat to its provider.</p>
+</details>
+<details>
+  <summary>What does Solum remember about me?</summary>
+  <p>Only the notes it has saved, which you can read and delete in Settings. They are stored on your device. If you use a cloud model, they can be sent along with the chat.</p>
+</details>
+<details>
+  <summary>Can I connect an MCP server?</summary>
+  <p>Yes, in Settings. The address must start with https. The server receives the tool requests the assistant makes, so add only servers you trust.</p>
+</details>
 
-  <details>
-    <summary>Does Solum work offline?</summary>
-    <p>Yes, with an on-device model. Once it is downloaded, chatting works in airplane mode with no network at all.</p>
-    <p>Cloud models are the exception — they need a connection, because the message goes to the provider you connected. Solum marks every model with where it runs, so you always know which kind you are talking to.</p>
-  </details>
+<h2>Alarms</h2>
+<details>
+  <summary>I can't find my alarm in the Clock app.</summary>
+  <p>Alarms set in Solum belong to Solum, so they don't appear in Clock. They still ring in silent mode and Focus. To see them, ask “What alarms do I have?” To stop one, ask “Cancel the 7am alarm.”</p>
+</details>
+<details>
+  <summary>Why does it ask before cancelling a repeating alarm?</summary>
+  <p>iOS can't skip just one day of a repeating alarm. Cancelling ends the whole repeat, so Solum checks with you first. If the alarm is ringing now, saying “stop” only silences it.</p>
+</details>
 
-  <details>
-    <summary>How do I use my own API key?</summary>
-    <p>Go to Settings and add a key for a provider you already have an account with. Its models then appear in the same picker as your on-device ones. Your key is stored in the iOS Keychain and sent only to that provider — Solum has no server in between and takes nothing for it. You pay your provider directly, at their prices.</p>
-  </details>
-
-  <details>
-    <summary>The app quit while loading a model.</summary>
-    <p>That usually means the model was too large for the memory your device can give one app — which is a good deal less than the device's total RAM. Pick a model whose gauge says it fits, or lower the context length in Settings, which is the other thing that grows memory use. Closing other apps first can help on tighter devices.</p>
-  </details>
-
-  <details>
-    <summary>Why is the AI slow, or why does my phone get warm?</summary>
-    <p>Running a language model is heavy work for a phone. Try a smaller model, keep Metal (GPU) acceleration enabled in Settings, or start a fresh conversation — very long chats take longer to process every turn. Newer devices with more memory run larger models noticeably faster.</p>
-  </details>
-
-  <details>
-    <summary>How do I send photos or voice messages to the AI?</summary>
-    <p>Both depend on the model. Models with a Vision badge accept photos — tap the paperclip in the chat bar. Models with a Voice Input badge accept spoken audio directly. With any other model the microphone button still works: it turns your speech into text on the device first.</p>
-  </details>
-
-  <details>
-    <summary>A model download failed or stopped — what now?</summary>
-    <p>Downloads continue in the background and can be paused and resumed from the Models screen. If one fails, check your connection and free storage space, then tap the model to retry. Partially downloaded files are cleaned up automatically.</p>
-  </details>
-
-  <details>
-    <summary>I asked for an alarm and can't find it in the Clock app.</summary>
-    <p>Alarms and timers the assistant sets belong to Solum, not to the Clock app, so they will not appear there. They are still real system alarms — they ring even when your phone is on silent or in Focus.</p>
-    <p>To see them, ask <em>"what alarms do I have?"</em>; to stop one, ask <em>"cancel the 7am alarm"</em>. The assistant can only see and cancel the alarms it set itself, so it will never tell you that you have none when your Clock app is full of them. If you would rather not have this at all, turn off Alarms for Solum in iOS Settings — but note that alarms already set will keep ringing until you cancel them from inside the app first.</p>
-  </details>
-
-  <details>
-    <summary>Cancelling a repeating alarm asked me to confirm. Why?</summary>
-    <p>Because there is no way to skip just one day of it. If an alarm repeats every weekday and you say "cancel tomorrow's alarm", the only thing iOS can do is end the whole repeat — so the assistant stops and asks instead of guessing. If it is ringing right now, saying "stop" just silences it and leaves the schedule alone; the alarm still rings tomorrow.</p>
-  </details>
-
-  <details>
-    <summary>Does Solum cost anything?</summary>
-    <p>No. The app is free and everything in it is included — every on-device model, Apple Intelligence, cloud providers, web search, weather, calendar and reminders, alarms and timers. There is no subscription and nothing to unlock.</p>
-    <p>One thing can still cost money, and it is not ours: a cloud model bills you directly through the API key you connected, at that provider's own prices. Solum adds nothing on top and never sees the payment.</p>
-  </details>
-
-  <details>
-    <summary>Is my data collected or uploaded anywhere?</summary>
-    <p>Nothing is ever sent to us — Solum has no server, no account, and no analytics. What can leave your device is exactly what you choose: a message to a cloud model you connected, your search words if you turn on web search, or a place for the weather. The <a href="privacy.html">privacy policy</a> lists all of it in one table.</p>
-  </details>
+<h2>Privacy</h2>
+<details>
+  <summary>Is my data sent anywhere?</summary>
+  <p>Nothing is sent to me by the app. Chats with an on-device model stay on your device. Cloud models, web search, weather, downloads and some dictation use other companies' services. The <a href="privacy.html">privacy policy</a> lists each one.</p>
+</details>
 </div>
+<script src="../hero.js"></script>
 </body>
 </html>

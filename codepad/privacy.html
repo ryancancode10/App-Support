@@ -4,95 +4,63 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CodePad — Privacy Policy</title>
-<style>
-  /* 색을 두 벌로 나눴다. 예전 판은 `color-scheme: light dark`를 선언해 놓고 값은 전부
-     어두운 색으로 박아 둬서, 라이트 모드로 쓰는 사람에게도 검은 페이지가 나왔다 —
-     선언만 있고 실제로는 한 벌뿐이었다. index.html·solum 쪽은 먼저 고쳤고 여기만 남아 있었다. */
-  :root {
-    color-scheme: light dark;
-    --bg: #ffffff;
-    --line: rgba(0,0,0,0.09);
-    --text: #111827;
-    --body: #374151;
-    --muted: #5b6472;
-    /* CodePad의 띠 색. index.html의 `.card.codepad`와 같은 값이라 카드에서 넘어온 사람이
-       같은 파랑을 계속 본다. */
-    --accent: #1f6feb;
-    /* 강조 상자는 배경이라 불투명도로 얹는다 — 라이트에서는 파랑이 옅게 깔리고,
-       다크에서는 같은 규칙이 어두운 판 위에서 그대로 성립한다. */
-    --accentWash: rgba(31,111,235,0.07);
-    --accentEdge: rgba(31,111,235,0.28);
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0b0f19;
-      --line: rgba(255,255,255,0.08);
-      --text: #f3f4f6;
-      --body: #c9d1d9;
-      --muted: #8b949e;
-      --accent: #79c0ff;
-      --accentWash: rgba(121,192,255,0.08);
-      --accentEdge: rgba(121,192,255,0.2);
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    padding: 48px 24px 80px;
-    line-height: 1.65;
-  }
-  .wrap { max-width: 680px; margin: 0 auto; }
-  h1 { font-size: 30px; margin: 0 0 4px; letter-spacing: -0.01em; }
-  .date { color: var(--muted); font-size: 14px; margin-bottom: 36px; }
-  h2 { font-size: 20px; margin: 32px 0 8px; }
-  p, li { color: var(--body); font-size: 16px; }
-  a { color: var(--accent); }
-  .back { display: inline-block; margin-bottom: 28px; color: var(--accent); text-decoration: none; font-size: 15px; }
-  .highlight {
-    background: var(--accentWash);
-    border: 1px solid var(--accentEdge);
-    border-radius: 14px;
-    padding: 16px 20px;
-    margin: 24px 0;
-  }
-  .highlight p { margin: 0; font-weight: 600; color: var(--text); }
-</style>
+<meta name="description" content="What CodePad does with your files and data.">
+<link rel="stylesheet" href="../app.css">
 </head>
-<body>
+<body class="codepad">
+<!-- 장식 영상. 누를 수 없고, 소리 트랙이 없고, 아이폰에서도 전체 화면으로 넘어가지 않는다. -->
+<div class="hero" aria-hidden="true">
+  <video muted autoplay loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback
+         controlslist="nodownload nofullscreen noremoteplayback" preload="auto" tabindex="-1" poster="header.jpg">
+    <source src="header.mp4" type="video/mp4">
+  </video>
+  <div class="shield"></div>
+</div>
 <div class="wrap">
   <a class="back" href="../index.html">&larr; Apps</a>
-  <h1>CodePad Privacy Policy</h1>
-  <p class="date">Last updated: July 23, 2026</p>
+<h1>CodePad Privacy Policy</h1>
+<p class="date">Effective December 31, 2026</p>
+<div class="highlight"><p>CodePad works on your files on your device. I don't run a server for it, and I don't receive your files, your edits, or any record of how you use the app. There are no accounts, ads, analytics, or tracking.</p></div>
+<p>CodePad is made and run by rcchoi, an independent developer ("I" on this page). This policy covers the CodePad app for iPhone and iPad.</p>
 
-  <div class="highlight">
-    <p>CodePad does not collect, store, or transmit any personal data. Period.</p>
-  </div>
+<h2>What CodePad uses, and why</h2>
+<dl>
+  <dt><strong>Files you pick</strong></dt>
+  <dd>Opened through the iOS file picker or shared from another app, so you can read and edit them. Saving writes your changes to the original file. CodePad doesn't look through your other files.</dd>
+  <dt><strong>A record of your open tabs</strong></dt>
+  <dd>iOS gives CodePad a small access record, called a bookmark, for each file. It is kept on your device so your tabs can come back.</dd>
+  <dt><strong>Code sent by link</strong></dt>
+  <dd>Another app, such as Solum, can hand code to CodePad with a codepad:// link. CodePad saves it as a file in its own storage on your device, and it is removed when you delete CodePad.</dd>
+</dl>
 
-  <h2>What CodePad does</h2>
-  <p>CodePad is a code viewer and editor. It opens files you explicitly select through the iOS document picker, displays them, and — if you choose to edit — saves your changes directly back to the original file. Everything happens on your device.</p>
+<h2>What leaves your device</h2>
+<p>CodePad doesn't send your files anywhere. Two things outside CodePad can still copy them:</p>
+<ul>
+  <li><strong>Your storage service.</strong> If a file lives in iCloud Drive, Dropbox, or a similar service, that service may sync the changes you save.</li>
+  <li><strong>Device backups.</strong> Depending on your settings, iOS may include CodePad's data in an iCloud or computer backup.</li>
+</ul>
 
-  <h2>Data collection</h2>
-  <ul>
-    <li><strong>No analytics.</strong> CodePad contains no analytics or tracking SDKs.</li>
-    <li><strong>No accounts.</strong> There is nothing to sign up for or log in to.</li>
-    <li><strong>No servers.</strong> We operate no backend. Your files and edits are never uploaded anywhere.</li>
-    <li><strong>No advertising.</strong> CodePad shows no ads and shares nothing with ad networks.</li>
-  </ul>
+<h2>HTML preview</h2>
+<p>When you preview an HTML file, its scripts can run on your device, but internet access is blocked. Images, fonts, and scripts hosted online won't load, and the page can't send anything out.</p>
 
-  <h2>File access</h2>
-  <p>CodePad can only access files you explicitly pick through the system document picker. Access is granted per-file by iOS (security-scoped access) and released when you close the file. CodePad never scans, indexes, or accesses any other files on your device.</p>
+<h2>Keeping and deleting</h2>
+<p>Files you edit stay where you put them until you delete them. Deleting CodePad removes its settings, tab records, and received code. It does not delete files stored elsewhere.</p>
 
-  <h2>A note on HTML preview</h2>
-  <p>When you preview an HTML file, it is rendered locally by the system web renderer (WebKit). If the HTML file itself references online resources (for example, an image hosted on the web), the renderer may request those resources from the network as part of displaying the page. CodePad itself initiates no network requests and receives no data from this process.</p>
+<h2>If you contact me</h2>
+<p>The <a href="support.html">support page</a> links to a feedback form hosted on Google Forms. I receive what you type into it and use it only to answer you or fix the problem you describe. I keep it only for as long as that takes, and I delete it sooner if you ask. Google also processes what you submit, under <a href="https://policies.google.com/privacy">its own privacy policy</a>. Please leave out passwords, API keys, and other people's personal information.</p>
 
-  <h2>Changes to this policy</h2>
-  <p>If this policy ever changes, the updated version will be posted at this page with a new "Last updated" date.</p>
+<h2>Your choices and rights</h2>
+<p>You can change CodePad's permissions at any time in the iOS Settings app. Because I don't receive what you do in the app, I have nothing from it to show you, correct, or delete. For feedback you sent me, you can ask to see it, correct it, delete it, or have me stop using it. Send the request through the same form, and say roughly when you wrote and what it was about so I can find it. Depending on where you live, you may also have the right to complain to your data protection authority.</p>
 
-  <h2>Contact</h2>
-  <p>Questions about privacy? See the <a href="support.html">support page</a>.</p>
+<h2>Children</h2>
+<p>CodePad isn't aimed at children, and the app doesn't send me personal information from anyone. If you are under 14, please ask a parent or guardian before using the feedback form.</p>
+
+<h2>Changes to this policy</h2>
+<p>I'll post any change on this page with a new effective date. If CodePad ever starts sending data somewhere new, this page will say so plainly.</p>
+
+<h2>Contact</h2>
+<p>Privacy questions and requests: <a href="https://forms.gle/Jm3jDNEy9FcMm2is7">feedback form</a>.</p>
 </div>
+<script src="../hero.js"></script>
 </body>
 </html>
